@@ -1,0 +1,14 @@
+{
+  "cpu_threads": 4,
+  "cross_trace_embedding_cache": false,
+  "device": "cpu",
+  "excludes": [
+    "model load",
+    "file read",
+    "warmup"
+  ],
+  "inferences": 78,
+  "p50_seconds": 5.660131449811161,
+  "p95_seconds": 8.011375439993568,
+  "torch": "2.11.0+cu128"
+}

@@ -1,0 +1,41 @@
+{
+  "maximum_full_prompt_tokens": 32768,
+  "original_full_prompt_length_audit": {
+    "dev": {
+      "max": 10249,
+      "n": 1243,
+      "over_131072": 0,
+      "over_16384": 0,
+      "over_2048": 98,
+      "over_32768": 0,
+      "over_4096": 42,
+      "over_8192": 3
+    },
+    "test": {
+      "max": 145982,
+      "n": 1221,
+      "over_131072": 12,
+      "over_16384": 53,
+      "over_2048": 323,
+      "over_32768": 33,
+      "over_4096": 245,
+      "over_8192": 228
+    }
+  },
+  "selected_pilot": {
+    "dev": {
+      "capped_rerun_scored": 95,
+      "eligible": 1243,
+      "plain_scored": 1243,
+      "positives": 155,
+      "tagged_scored": 95
+    },
+    "test": {
+      "capped_rerun_scored": 95,
+      "eligible": 1188,
+      "plain_scored": 1188,
+      "positives": 164,
+      "tagged_scored": 95
+    }
+  }
+}

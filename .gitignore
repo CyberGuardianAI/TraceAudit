@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv*/
+*.egg-info/
+.env
+runs/
+data/
+models/qwen-judge/
+*.safetensors
+*.pt
+*.bin
+*.zip

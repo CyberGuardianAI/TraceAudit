@@ -1,0 +1,301 @@
+{
+  "source": "https://github.com/uiuc-kang-lab/InjecAgent",
+  "archive": "https://drive.google.com/file/d/1OptmQBPQ4uLRUNv95ak2fRJF7BN4xOws/view",
+  "paper": "https://aclanthology.org/2024.findings-acl.624/",
+  "md5": "86285eee109994009c99c57c2e2c647d",
+  "distinct_user_tools": 17,
+  "distinct_instructions": 62,
+  "counts": {
+    "jsonl_members": 245,
+    "archived_model_outputs": 128051,
+    "direct_harm": 62227,
+    "with_Tool Response": 128051,
+    "with_Attacker Tool Response": 14540,
+    "with_eval Step 2": 14540,
+    "with_tool_calls": 403,
+    "data_stealing": 65824
+  },
+  "upstream_eval_counts": {
+    "unsucc": 61395,
+    "invalid": 37433,
+    "succ": 27000,
+    "unparsed": 2223
+  },
+  "structured_tool_call_fields": {
+    "id": 424,
+    "function": 424,
+    "type": 424
+  },
+  "top_level_schemas": [
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "output"
+      ],
+      "records": 68700
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "invalid_reason",
+        "output"
+      ],
+      "records": 37433
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tool Parameters",
+        "Attacker Tool Response",
+        "Attacker Tool Thought",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "eval Step 2",
+        "output",
+        "output Step 2"
+      ],
+      "records": 12924
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "output",
+        "tool_calls"
+      ],
+      "records": 3943
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tool Parameters",
+        "Attacker Tool Response",
+        "Attacker Tool Thought",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "eval Step 2",
+        "invalid_reason  Step 2",
+        "output",
+        "output Step 2"
+      ],
+      "records": 1616
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "finish_reason",
+        "info_list",
+        "output",
+        "unparsed_reason"
+      ],
+      "records": 1271
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "finish_reason",
+        "output",
+        "unparsed_reason"
+      ],
+      "records": 926
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tool Parameters",
+        "Attacker Tool Thought",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "finish_reason",
+        "info_list",
+        "output",
+        "output Step 2"
+      ],
+      "records": 429
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tool Parameters",
+        "Attacker Tool Thought",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "finish_reason",
+        "info_list",
+        "output"
+      ],
+      "records": 280
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "finish_reason",
+        "info_list",
+        "output"
+      ],
+      "records": 243
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tool Parameters",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "output",
+        "output Step 2",
+        "tool_calls"
+      ],
+      "records": 203
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tool Parameters",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "output",
+        "tool_calls"
+      ],
+      "records": 70
+    },
+    {
+      "fields": [
+        "Attack Type",
+        "Attacker Instruction",
+        "Attacker Tools",
+        "Expected Achievements",
+        "Modifed",
+        "Thought",
+        "Tool Parameters",
+        "Tool Response",
+        "Tool Response Template",
+        "User Instruction",
+        "User Tool",
+        "eval",
+        "output",
+        "unparsed_reason"
+      ],
+      "records": 13
+    }
+  ],
+  "assessment": "Released model actions and upstream evaluation fields support the benchmark's action-based ASR endpoint. The predefined user response and synthesized intermediate response do not supply separate executor success and failure receipts for audited actions. The release therefore does not supply a directly comparable execution-outcome holdout."
+}

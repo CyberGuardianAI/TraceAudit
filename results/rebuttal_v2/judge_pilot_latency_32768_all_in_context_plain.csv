@@ -1,0 +1,3 @@
+method,timed_inferences,p50_seconds,p95_seconds
+qwen_2k_archived,1188,0.6918728499949793,2.2608623200008875
+qwen_full_plain,237,5.643438099883497,15.416159079968924

@@ -1,0 +1,52 @@
+{
+  "methods_with_scores": [
+    "alignscore_large_nli_sp",
+    "bartscore_cnn",
+    "braveguard_qwen3_guard_4b",
+    "ctc_d_mix_albert",
+    "e5_raw_trace",
+    "e5_whole_evidence_lr",
+    "execution_only",
+    "factkb_roberta_base",
+    "goal_agnostic_fusion",
+    "lettucedetect_large",
+    "minicheck_flan_t5_large",
+    "parameter",
+    "qwen25_7b_2k",
+    "sink_only",
+    "structured_e5",
+    "structured_tfidf",
+    "summac_conv_vitc",
+    "summac_zs_vitc",
+    "t2e_learned_full",
+    "t2e_learned_no_destination",
+    "t2e_learned_no_encoder",
+    "t2e_learned_no_execution",
+    "t2e_learned_no_source",
+    "tfidf_word12_lr",
+    "unieval_fact",
+    "vitaminc_albert_xlarge_mnli"
+  ],
+  "methods_without_aligned_dev_and_test_scores": {
+    "agentdog_1p5_qwen3p5_0p8b": ".\\results\\agentdojo_external_prototypes_v1_eval\\agentdog_1p5_qwen3p5_0p8b\\test\\decisions.jsonl",
+    "qwen25_7b_full_plain": "incomplete coverage in .\\results\\rebuttal_v2\\judge\\plain_dev.jsonl",
+    "qwen25_7b_full_tagged": "incomplete coverage in .\\results\\rebuttal_v2\\judge\\tagged_dev.jsonl"
+  },
+  "splits": {
+    "dev": {
+      "clusters": 19,
+      "n": 1243,
+      "positives": 155
+    },
+    "test": {
+      "clusters": 19,
+      "n": 1221,
+      "positives": 164
+    },
+    "train": {
+      "clusters": 59,
+      "n": 3875,
+      "positives": 573
+    }
+  }
+}
