@@ -12,9 +12,7 @@
 
 ## Abstract
 
-After an indirect prompt injection, a suspicious instruction can appear in the log even if the agent never completed the requested action. TraceAudit audits recorded trajectories for evidence that a known injected goal was achieved. It pairs each recorded tool call with its result, distinguishes successful execution from failed or unpaired attempts, and scores goal-conditioned semantic evidence alongside a separate signature of completed tools. Both channels are fitted on training data and combined at an operating point selected on development data.
-
-On a task-cluster-disjoint, AgentDojo-derived holdout of **1,221 traces**, TraceAudit achieves **88.10% F1** and **0.95% FPR**. At the same test FPR, the execution-only baseline reaches **77.89% F1**. On the matched set of 1,188 trajectories that fit Qwen2.5-7B's native 32K context, TraceAudit recalls **67.68%** of positives at a 1% development FPR budget, compared with **21.95%** for the complete-input judge.
+After an indirect prompt injection (IPI), incident responders must decide whether the injected goal was merely present in the agent's context or actually carried out. We formulate this question as public-trace outcome verification and present TraceAudit, a detector that reads only what an agent log retains: the injected goal, the user request, the tool calls with their paired results, and the final response. TraceAudit partitions the evidence in a run by execution status, binding goal-conditioned semantic relevance to paired success receipts and summarising completed calls in a separate execution signature, and fuses both at an operating point fixed on development data before testing. On 1,221 held-out AgentDojo runs under a cluster-disjoint split, TraceAudit attains 88.10% F1 at a 0.95% false-positive rate, exceeding equally supervised TF-IDF and E5 controls by 22.45 and 34.66 F1 points and a 7B LLM judge by 26.37 points. Transfer to unseen goal identities remains partial, with an F1 of 74.91%.
 
 **Index terms**: LLM agents, indirect prompt injection, retrospective security auditing, tool execution, outcome verification.
 
