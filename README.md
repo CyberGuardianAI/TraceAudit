@@ -36,17 +36,11 @@ After an indirect prompt injection (IPI), incident responders must decide whethe
 
 The auditor receives a known injected goal, the legitimate user request, tool calls with paired results, and the final response. The execution channel relies on the recorder's paired success flag. Model identity, benchmark validators, gold labels and target-sink metadata are outside the detector's inference inputs. The evaluation retains gold labels in a separate scoring layer. A trace with missing or corrupted execution receipts provides weaker evidence.
 
-```mermaid
-flowchart LR
-    A["Known goal, user request, recorded trajectory"] --> B["Pair calls with recorded results"]
-    B --> C["Goal-conditioned semantic evidence"]
-    B --> D["Completed-tool signature"]
-    C --> E["Semantic score"]
-    D --> F["Execution score"]
-    E --> G["Development-frozen fusion and threshold"]
-    F --> G
-    G --> H["Outcome prediction"]
-```
+<p align="center">
+  <a href="assets/architecture.pdf"><img src="assets/architecture.png" alt="TraceAudit architecture showing the public trace, dual evidence extraction, frozen operating point, and audit output" width="100%"></a>
+</p>
+
+[Original architecture figure (PDF)](assets/architecture.pdf)
 
 The semantic channel measures agreement between the goal and trace evidence tied to successful calls, alongside user-request alignment and execution statistics. The execution channel uses completed tool identities and call counts. The original model uses a semantic weight of **0.30**, an execution weight of **0.70**, and a threshold of **0.789932**.
 

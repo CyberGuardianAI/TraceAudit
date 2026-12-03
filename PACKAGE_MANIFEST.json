@@ -29,8 +29,8 @@
       "sha256": "bf410e8dbb7ed30a9c261fb67e044429914df0bb95cf1a079bf222b6f5b962ea"
     },
     "README.md": {
-      "bytes": 9559,
-      "sha256": "24cfe720513c45f12b7bc2b807686be4eab2d957cd8a78182ba4e8f178288e13"
+      "bytes": 9521,
+      "sha256": "17e9bd3860ed25b4331017a6a8ae97d2fb1bb93a501e6a3e323b37fc7feb6d90"
     },
     "results/public_semantic_paper_v1/ablation.csv": {
       "bytes": 3729,
@@ -331,6 +331,14 @@
     "tests/test_semantic_models.py": {
       "bytes": 4973,
       "sha256": "28c30ad87aab525480b0c7471f95890e16a886d82761e6ec9418945fcde67b26"
+    },
+    "assets/architecture.pdf": {
+      "bytes": 1182849,
+      "sha256": "c542225bab1c8c116562e4e782dcfe4372f523a7872c03d1db9c1a134a5af910"
+    },
+    "assets/architecture.png": {
+      "bytes": 444023,
+      "sha256": "4fb1a026bc3ab4913d95bd16b0c99a5df46ee2c888b7878b2cf671ae6b6ed2cd"
     }
   },
   "schema": 1
